@@ -1,0 +1,57 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+    color:black
+
+}
+header{
+    color: #b8ab1d;
+    background-color: darkkhaki;
+    border-radius: 20px;
+    text-align: center;
+    height: 70px;
+    width: 100%;
+    font-size: x-large ;
+    font-style: initial;
+}
+h1{
+    color: darkgoldenrod;
+    font-family:sans-serif ;
+}
+header h1{
+    padding: 10px;
+    
+}
+a{
+    padding: 50px;
+    text-decoration:none;
+    color:#c2b41f 
+}
+.anchor-decore{
+    padding: 20px;
+}
+p{
+    padding: 20px;
+    text-align: left;
+    font-family:"Brush Script MT",cursive;
+}
+div{
+    border-color: #65c213;
+    border: 2px ;
+    padding: 10px;
+    margin: 10px;
+}
+img{
+    border-radius: 20px;
+}
+.about{
+    margin: 20px;
+    font-size: xxx-large;
+    font-style: oblique;
+}
+.jewe{
+    border-radius: 2%;
+    height: 450px;
+    width: 350px;
+}

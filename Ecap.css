@@ -1,0 +1,20 @@
+header{
+    background-color:blueviolet;
+    color:aliceblue;
+}
+.logo{
+    height:100px;
+    width:100px ;
+    border-radius:50px;
+}
+.header-decore{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+}
+.head{
+    background-color: white;
+    display: flex;
+
+
+}
